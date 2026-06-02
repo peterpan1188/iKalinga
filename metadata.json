@@ -1,0 +1,10 @@
+{
+  "name": "iKalinga",
+  "description": "A modern animal welfare platform built to connect rescuers, adopters, shelters, veterinarians, and compassionate communities.",
+  "requestFramePermissions": [
+    "camera"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
